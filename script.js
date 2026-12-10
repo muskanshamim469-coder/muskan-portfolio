@@ -7,7 +7,7 @@ const SITE_CONFIG = {
   whatsapp: "",     
   github: "",       
   linkedin: "",     
-  cvPath: "",       
+  cvPath: "assets/Muskan-CV.pdf",       
 formEndpoint: "https://formspree.io/f/xvkrpwzd"
 };
 
@@ -24,7 +24,6 @@ const PROJECTS = [
     imageAlt: "Cover screenshot of the SRC Travel Agencies Bus Ticket Management System",
     video: ""
   },
-
 
 
 
